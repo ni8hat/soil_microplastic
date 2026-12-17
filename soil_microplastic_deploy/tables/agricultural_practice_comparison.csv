@@ -1,0 +1,15 @@
+Practice,Category,count,median
+Irrigation_pipes,No,106,57.31632168333333
+Irrigation_pipes,Yes,86,875.0891200166666
+Nets,No,182,108.0
+Nets,Yes,10,4.3
+Greenhouses,No,169,126.66666666666667
+Greenhouses,Yes,23,43.86925258666667
+Polytunnels,No,187,100.42946813666667
+Polytunnels,Yes,5,1053.2301179666667
+Packaging,No,172,75.32210109833333
+Packaging,Yes,20,1243.8804314504998
+Compost_use,No,46,52.439874913333334
+Compost_use,Yes,146,270.65656507666665
+Coated_fertiliser_use,No,154,83.58110339666666
+Coated_fertiliser_use,Yes,38,558.2397491016667
